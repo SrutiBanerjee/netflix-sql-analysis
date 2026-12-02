@@ -1,6 +1,6 @@
-# 【entity-Netflix¦canonical_name=Netflix】 SQL Analysis
+# Netflix SQL Analysis
 
-SQL-based analysis of 【entity-Netflix¦canonical_name=Netflix】 movies and TV shows to answer key business questions about content, genres, and viewer trends.
+SQL-based analysis of Netflix movies and TV shows to answer key business questions about content, genres, and viewer trends.
 
 ## 📊 Project Overview
 Used SQL to explore the 【entity-Netflix¦canonical_name=Netflix】 catalogue and understand what type of content dominates, how it has changed over years, and what drives the platform.
